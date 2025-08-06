@@ -1,0 +1,23 @@
+###
+
+POST http://localhost:8585/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "Alex",
+  "password": "password123"
+}
+
+###
+
+POST http://localhost:8585/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "Alex",
+  "password": "password123"
+}
+
+###
+GET http://localhost:8585/api/auth/profile
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc1NDM5MzI0NywiZXhwIjoxNzU0NDc5NjQ3fQ.MFvZ2HmvuyUyq9O8KiVVHjrEkUGEou1ShIxKHdZYXn0
